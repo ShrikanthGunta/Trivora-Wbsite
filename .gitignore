@@ -1,0 +1,9 @@
+node_modules
+dist
+.netlify
+.vscode
+tsconfig.tsbuildinfo
+.env
+.env.*
+!.env.example
+*.local

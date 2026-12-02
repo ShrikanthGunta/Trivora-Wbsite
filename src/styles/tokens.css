@@ -1,0 +1,71 @@
+/* Design Tokens — Trivora Tech Consulting
+ * Palette informed by existing brand identity (#0A1F44 navy, cobalt swoosh)
+ * Restrained architectural palette: warm off-white, deep graphite, single cobalt accent.
+ * All text/surface pairings verified for WCAG 2.2 AA (>= 4.5:1 normal, >= 3:1 large).
+ */
+
+:root {
+  /* Surfaces */
+  --bg-paper: #f7f6f2;
+  --bg-surface: #ffffff;
+  --bg-stone: #eceae3;
+  --bg-graphite: #14181f;
+  --bg-graphite-elevated: #1c222c;
+
+  /* Ink */
+  --ink-primary: #14181f;
+  --ink-secondary: #3f4754;
+  --ink-muted: #58616e;
+  --ink-on-dark: #f4f3ee;
+  --ink-on-dark-muted: #b5bdc9;
+
+  /* Brand & Deliberate Single Accent (Cobalt from Trivora mark) */
+  --brand-navy: #0a1f44;
+  --accent: #0f52ba;
+  --accent-hover: #0a3d8f;
+  --accent-on-dark: #74acff;
+  --accent-tint: rgba(15, 82, 186, 0.08);
+  --accent-tint-strong: rgba(15, 82, 186, 0.14);
+
+  /* Rules & Borders */
+  --border-hairline: #d6d2c7;
+  --border-strong: #b4afa2;
+  --border-dark: #2c3442;
+
+  /* Semantic Feedback */
+  --status-error: #b42318;
+  --status-error-bg: #fef3f2;
+  --status-error-border: #fecdca;
+  --status-notice: #7a4b00;
+  --status-notice-bg: #fef7e8;
+  --status-notice-border: #f3d59b;
+  --status-success: #14532d;
+  --status-success-bg: #f0fdf4;
+
+  /* Typography */
+  --font-serif: 'Newsreader', Georgia, 'Times New Roman', serif;
+  --font-sans: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Type Scale */
+  --text-xs: 0.75rem;     /* 12px */
+  --text-sm: 0.875rem;    /* 14px */
+  --text-base: 1rem;      /* 16px */
+  --text-lg: 1.125rem;    /* 18px */
+  --text-xl: 1.375rem;    /* 22px */
+  --text-2xl: 1.75rem;    /* 28px */
+  --text-3xl: clamp(2rem, 3.2vw, 2.75rem);
+  --text-display: clamp(2.5rem, 4.8vw, 4rem);
+
+  /* Layout & Rhythm */
+  --container-max: 1220px;
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+  --section-py: clamp(4rem, 7vw, 6.5rem);
+  --radius-sm: 2px;
+  --radius-md: 4px;
+
+  /* Motion */
+  --ease-architectural: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 160ms;
+  --duration-base: 240ms;
+}
